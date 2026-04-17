@@ -1,0 +1,50 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos sensíveis - API KEYS
+.env
+*.env
+.env.local
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache de modelos (Hugging Face)
+.cache/
+models/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak

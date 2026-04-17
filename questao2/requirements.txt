@@ -1,0 +1,7 @@
+# requirements.txt
+# Dependências necessárias para a Questão 2
+langchain==0.3.13
+langchain-openai==0.2.10
+langchain-core==0.3.28
+openai==1.58.1
+python-dotenv==1.0.1
